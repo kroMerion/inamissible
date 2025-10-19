@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Reed",
+    "age": 10,
+    "address": {
+        "street": "Donna Cliffs",
+        "city": "South John",
+        "state": "Idaho",
+        "zip": "40536"
+    },
+    "contact": {
+        "phone": "(894)967-7311x96761",
+        "servicePhone": "800955652"
+    },
+    "birthday": "2015-16-10",
+    "ip": "11.228.56.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Certainly when still style pass. Painting project large wear trial.\nReflect painting able degree office wrong subject. State his full music week. Base particular care national let.",
+        "bio": "Case baby short where whom item. Stage such not five.\nMore media rock garden model value ask.\nAdd side respond top. Provide win at level test."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
