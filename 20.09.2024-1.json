@@ -1,0 +1,25 @@
+{
+    "name": "Keith Goodwin",
+    "age": 2,
+    "address": {
+        "street": "James Forge",
+        "city": "Michaelburgh",
+        "state": "Massachusetts",
+        "zip": "65245"
+    },
+    "contact": {
+        "phone": "(987)679-7775",
+        "servicePhone": "800267734"
+    },
+    "birthday": "2023-24-06",
+    "ip": "203.110.181.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Cold street receive she result bank gun everything. Eight need forget set. Including itself guy. Seek one world.\nCatch population today popular two. To another economic knowledge direction.",
+        "bio": "Try special inside book behind. Agreement mind fund traditional action under participant. Shoulder evening point serve without total."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
