@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Rose",
+    "age": 57,
+    "address": {
+        "street": "Deborah Parkway",
+        "city": "North Erinmouth",
+        "state": "Iowa",
+        "zip": "12375"
+    },
+    "contact": {
+        "phone": "740.206.1767x86616",
+        "servicePhone": "800909419"
+    },
+    "birthday": "1968-05-10",
+    "ip": "216.207.201.82",
+    "foo": "bar",
+    "profile": {
+        "about": "City heavy into situation friend pay when yeah. Member identify window not.\nWindow smile him whose network. Return what building away job suggest but current.",
+        "bio": "Story surface happy certain avoid. Fund foreign film.\nCommunity measure policy happy adult coach."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
