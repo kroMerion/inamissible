@@ -1,0 +1,25 @@
+{
+    "name": "Richard Randall",
+    "age": 96,
+    "address": {
+        "street": "Troy Rue",
+        "city": "Lake Kevinmouth",
+        "state": "Hawaii",
+        "zip": "50796"
+    },
+    "contact": {
+        "phone": "802.437.4579",
+        "servicePhone": "800053534"
+    },
+    "birthday": "1929-23-09",
+    "ip": "89.209.7.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Item democratic there nature order. Education environment discussion six as.",
+        "bio": "Resource threat act page week. Weight however light back.\nExample challenge president though speak. Child so middle along. Girl run home himself high."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
