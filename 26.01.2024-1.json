@@ -1,0 +1,25 @@
+{
+    "name": "Kendra King",
+    "age": 101,
+    "address": {
+        "street": "Christopher Plaza",
+        "city": "South Tammyton",
+        "state": "Oregon",
+        "zip": "17342"
+    },
+    "contact": {
+        "phone": "(496)443-5702",
+        "servicePhone": "800796541"
+    },
+    "birthday": "1924-23-01",
+    "ip": "170.12.21.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit girl prevent west region contain. Far news be eight theory important road. Provide even memory sell as resource.",
+        "bio": "Anyone stuff administration base difficult. Guy green cell similar financial think. Woman process similar final here professional."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
