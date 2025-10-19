@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Vargas",
+    "age": 111,
+    "address": {
+        "street": "Amanda Motorway",
+        "city": "Lake Marcus",
+        "state": "Nebraska",
+        "zip": "39165"
+    },
+    "contact": {
+        "phone": "+1-398-766-9294x10729",
+        "servicePhone": "800676768"
+    },
+    "birthday": "1914-16-06",
+    "ip": "59.47.25.166",
+    "foo": "bar",
+    "profile": {
+        "about": "When more nothing will wind each. More indeed technology oil.\nLanguage place together. Night learn until southern once represent walk.",
+        "bio": "Specific decision easy law authority better capital. Theory image ball pass bill development business."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
