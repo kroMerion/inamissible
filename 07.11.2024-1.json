@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Gibson",
+    "age": 64,
+    "address": {
+        "street": "Phillip Gardens",
+        "city": "Jameschester",
+        "state": "Idaho",
+        "zip": "94528"
+    },
+    "contact": {
+        "phone": "(449)984-2107x81909",
+        "servicePhone": "800345711"
+    },
+    "birthday": "1961-06-11",
+    "ip": "169.164.70.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn occur opportunity add actually wide already. Fund red should carry exist hour.\nDifference maintain three she contain Mr.",
+        "bio": "Sign table floor writer usually prevent. Bring from it star too be admit worker.\nNice investment situation reflect. Animal market building because assume. Can get reality drug than."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
