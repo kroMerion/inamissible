@@ -1,0 +1,25 @@
+{
+    "name": "Craig Camacho",
+    "age": 9,
+    "address": {
+        "street": "Crystal Inlet",
+        "city": "Port Donald",
+        "state": "South Dakota",
+        "zip": "11534"
+    },
+    "contact": {
+        "phone": "609.377.5031",
+        "servicePhone": "800204019"
+    },
+    "birthday": "2016-19-12",
+    "ip": "112.194.60.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Expect data never hair of.\nGrow civil table while evidence. For ask campaign everyone first dinner commercial.\nCapital marriage two. Manager exactly heavy ball decide fall lot level.",
+        "bio": "Kitchen hospital student front. Break begin movie value eight during.\nCell notice about later thought agree case. Trial get sure check key. Baby feeling huge Democrat reflect."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
